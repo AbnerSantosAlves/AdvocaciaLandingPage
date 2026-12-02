@@ -1,0 +1,49 @@
+:root {
+  --bg: #fff;
+  --gradient-light: linear-gradient(180deg, #fff, #eff2f7);
+  --gradient-neon: linear-gradient(135deg, #00d4ff, #0a6cff 55%, #5a3dff);
+  --gradient-navy: linear-gradient(135deg, #050f20, #0b2349 55%, #123a86);
+  --sh: 0 20px 44px rgba(11, 27, 51, .10);
+  --ink: #0b1b33;
+  --muted: #586377;
+  --line: #e3e8f0;
+  --grid: #d3dbe8;
+
+  --accent: #00c8ff;
+  --accent-blue: #008cff;
+  --border-glow: rgba(0, 174, 255, 0.35);
+
+  --glow-shadow: 0 10px 30px rgba(10, 108, 255, 0.38);
+
+  font-family: Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 72px;
+}
+
+#root {
+  min-height: 100svh;
+}
